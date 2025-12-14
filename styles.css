@@ -1,0 +1,89 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#0b1220;
+    color:white;
+    padding:24px;
+  }
+  
+  .featured{
+    max-width:1100px;
+    margin:0 auto;
+  }
+  
+  .featured-card{
+    background: linear-gradient(90deg, #2f62ff, #6a39ff);
+    border-radius:22px;
+    padding:28px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+  }
+  
+  .pill{
+    display:inline-block;
+    padding:6px 12px;
+    border-radius:999px;
+    background: rgba(255,255,255,0.18);
+    font-size:12px;
+  }
+  
+  .title{
+    margin:16px 0 10px;
+    font-size:52px;
+    line-height:1.05;
+  }
+  
+  .desc{
+    max-width:620px;
+    opacity:0.9;
+    line-height:1.6;
+  }
+  
+  .btn-row{
+    display:flex;
+    gap:12px;
+    margin-top:18px;
+  }
+  
+  .btn{
+    border:none;
+    border-radius:12px;
+    padding:12px 18px;
+    cursor:pointer;
+    font-weight:600;
+  }
+  
+  .primary{
+    background:#ff3fa5;
+    color:white;
+  }
+  
+  .secondary{
+    background: rgba(255,255,255,0.18);
+    color:white;
+  }
+  
+  .stats-row{
+    display:flex;
+    gap:12px;
+    margin-top:22px;
+  }
+  
+  .stat-box{
+    background: rgba(255,255,255,0.14);
+    border-radius:14px;
+    padding:12px 14px;
+    min-width:140px;
+  }
+  
+  .stat-label{
+    display:block;
+    font-size:12px;
+    opacity:0.85;
+  }
+  
+  .stat-value{
+    display:block;
+    font-size:22px;
+    font-weight:700;
+    margin-top:6px;
+    }
